@@ -1,0 +1,49 @@
+:host {
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-4);
+  width: 100%;
+}
+
+h1 {
+  font-size: var(--text-lg);
+  line-height: var(--leading-lg);
+}
+
+/* ---------- Table cells ---------- */
+.name-link {
+  display: block;
+  font-weight: var(--weight-semibold);
+  border-radius: var(--radius-sm);
+}
+
+.name-link:focus-visible {
+  outline: 3px solid var(--color-focus);
+  outline-offset: 2px;
+}
+
+.name-link:hover {
+  text-decoration: underline;
+}
+
+/* One line only, cut with "…" when it is too long */
+.description {
+  display: block;
+  max-width: 40ch;
+  overflow: hidden;
+  white-space: nowrap;
+  text-overflow: ellipsis;
+  color: var(--color-text-muted);
+  font-size: var(--text-xs);
+  line-height: var(--leading-xs);
+}
+
+.buttons {
+  display: flex;
+  gap: var(--space-2);
+}
+
+/* Space between the two skeleton lines of the Name cell */
+app-skeleton + app-skeleton {
+  margin-top: var(--space-1);
+}

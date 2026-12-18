@@ -1,0 +1,10 @@
+.form-footer {
+  color: var(--color-text-muted);
+  text-align: center;
+}
+
+.form-footer a {
+  color: var(--color-text);
+  font-weight: var(--weight-semibold);
+  text-decoration: underline;
+}

@@ -1,0 +1,14 @@
+/* Estilos globales: primero las variables, luego el reset */
+@import './styles/tokens.css';
+@import './styles/reset.css';
+@import './styles/forms.css';
+@import './styles/pages.css';
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
